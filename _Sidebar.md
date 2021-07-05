@@ -1,5 +1,5 @@
 - [Proving](Home)
 - Explore
-    - [Gebruikersvoorwaarden](//aliconnect.nl/aliconnect/wiki/Explore-Legal-Terms-of-use)
-    - [Cookie beleid](//aliconnect.nl/aliconnect/wiki/Explore-Legal-Cookie-Policy)
-    - [Privacy beleid](//aliconnect.nl/aliconnect/wiki/Explore-Legal-Privacy-Policy)
+    - [Gebruikersvoorwaarden](//aliconnect.nl/sdk/wiki/Explore-Legal-Terms-of-use)
+    - [Cookie beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Cookie-Policy)
+    - [Privacy beleid](//aliconnect.nl/sdk/wiki/Explore-Legal-Privacy-Policy)
